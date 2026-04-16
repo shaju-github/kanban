@@ -1,0 +1,58 @@
+{
+  "project": "kanban",
+  "prompts": 32,
+  "api_calls": 425,
+  "active_hours": 0.8,
+  "input_tokens": 4005,
+  "output_tokens": 172026,
+  "total_tokens": 176031,
+  "cache_read": 16389524,
+  "cache_write": 676739,
+  "lines_written": 2852,
+  "cost": 9.96,
+  "cost_per_prompt": 0.31,
+  "cost_per_line": 0.0035,
+  "sessions": 4,
+  "model_breakdown": {
+    "sonnet": {
+      "api_calls": 286,
+      "input_tokens": 723,
+      "output_tokens": 147569,
+      "cache_read": 12491982,
+      "cache_write": 408867,
+      "cost": 7.5
+    },
+    "haiku": {
+      "api_calls": 70,
+      "input_tokens": 3203,
+      "output_tokens": 11764,
+      "cache_read": 1662011,
+      "cache_write": 175099,
+      "cost": 0.45
+    },
+    "opus": {
+      "api_calls": 69,
+      "input_tokens": 79,
+      "output_tokens": 12693,
+      "cache_read": 2235531,
+      "cache_write": 92773,
+      "cost": 2.02
+    }
+  },
+  "tool_calls": {
+    "Agent": 5,
+    "Write": 48,
+    "Bash": 103,
+    "Read": 92,
+    "Edit": 6,
+    "Skill": 3,
+    "Grep": 8,
+    "ToolSearch": 4,
+    "EnterPlanMode": 1,
+    "ExitPlanMode": 1,
+    "TaskCreate": 5,
+    "TaskUpdate": 10,
+    "WebFetch": 1
+  },
+  "updated_at": "2026-04-16T23:51:13.226550"
+}
