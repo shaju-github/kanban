@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "kyc": {
+      "command": "node",
+      "args": ["/Users/shaju/projects/kyc-mcp-server/dist/index.js"],
+      "env": {
+        "DATABASE_URL": "postgresql://kyc_user:kyc_pass@localhost:5433/kyc_db"
+      }
+    }
+  }
+}
